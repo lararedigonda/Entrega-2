@@ -4,8 +4,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!-- Relación CSS -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <!-- Relación CSS y bootstrap-->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
     <link rel="stylesheet" href="./assets/css/style.css">
     <!-- Relación tipo de fuente -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -20,26 +21,56 @@
     <header>
         <img src="assets/img/logo.png" width="150">
         <h1 class="encabezado">Con las manos en la arcilla</h1>
-<!-- Rutas relativas -->
-    <div class="nav">
-        <nav>
-        <ul>
-            <li><a href="pages/Productos.html">Productos</a></li>
-            <li><a href="pages/Quienes somos.html">Quiénes somos</a></li>
-            <li><a href="pages/Talleres, cursos y eventos.html">Talleres, cursos y eventos</a></li>
-            <li><a href="pages/Testimonios.html">Testimonios</a></li>
-        </ul>
+        <!-- Rutas relativas -->
+        <nav class="navbar navbar-expand-lg-mi-fondo">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#"><img src="assets/img/logo sin fondo.png" width="50"></a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav">
+                        <!-- <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="#">-</a>
+                        </li> -->
+                        <li class="nav-item">
+                            <a class="nav-link" href="pages/Productos.html">Productos</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="pages/Quienes somos.html">Quienes somos</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="pages/Talleres, cursos y eventos.html">Talleres, cursos y
+                                eventos</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="pages/Testimonios.html">Testimonios</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
         </nav>
-    </div>
+        <!--         <div class="nav">
+            <nav>
+                <ul>
+                    <li><a href="pages/Productos.html">Productos</a></li>
+                    <li><a href="pages/Quienes somos.html">Quiénes somos</a></li>
+                    <li><a href="pages/Talleres, cursos y eventos.html">Talleres, cursos y eventos</a></li>
+                    <li><a href="pages/Testimonios.html">Testimonios</a></li>
+                </ul>
+            </nav>
+        </div> -->
     </header>
     <main>
-        <p><strong>Te invitamos a conocernos un poco más y a conocer nuestros servicios y talleres.</strong></p>
-
-        <img src="assets/img/WhatsApp Image 2025-03-12 at 11.50.30.JPG" width="400" height="400">
-
-        <img src="assets/img/WhatsApp Image 2025-03-12 at 11.50.29 (1).JPG" width="400" height="400">
-
-        <img src="assets/img/IMG_3998.JPG" width="400" height="400">
+        <section class="introduccion">
+            <p><strong>Te invitamos a conocernos un poco más y a conocer nuestros servicios y talleres.</strong></p>
+        </section>
+        <section class="inicio">
+            <img src="assets/img/WhatsApp Image 2025-03-12 at 11.50.30.JPG">
+            <img src="assets/img/WhatsApp Image 2025-03-12 at 11.50.29 (1).JPG">
+            <img src="assets/img/IMG_3998.JPG">
+        </section>
         <section class="quienessomos">
             <h2><strong>Quiénes somos</strong></h2>
             <h3>Somos Lari y Lu</h3>
@@ -71,6 +102,26 @@
                 <li>Un dia distinto con amigas/os</li>
             </ul>
         </section>
+        <section class="gallery">
+            <div>
+                <img src="./assets/img/IMG_3464.jpg" alt="">
+            </div>
+            <div>
+                <img src="./assets/img/IMG_3466.jpg" alt="">
+            </div>
+            <div>
+                <img src="./assets/img/IMG_3658.jpg" alt="">
+            </div>
+            <div>
+                <img src="./assets/img/IMG_3671.jpg" alt="">
+            </div>
+            <div>
+                <img src="./assets/img/IMG_1027.jpg" alt="">
+            </div>
+            <div>
+                <img src="./assets/img/IMG_3963.jpg" alt="">
+            </div>
+        </section>
         <section class="productos">
             <h2><strong>Productos</strong></h2>
             <ul>
@@ -81,41 +132,84 @@
         </section>
         <section class="testimonios">
             <h2><strong>Testimonios</strong></h2>
-            <p>Agustina: Gracias por la buena onda. Fue un cumpleaños hermoso compartido con toda mi gente haciendo algo
-                que nos gusta y nos quedará de recuerdo</p>
-            <p>Micaela: gracias por el taller que nos permitio saber todo el proceso de la ceramica y poner toda la
-                energia en la arcilla. Re lindo encuentro!</p>
-            <p>Mara: me encanto pasar el dia del amigo de una forma diferente y divertida. Esta buena la propuesta
-                que dan para distintos eventos.</p>
-        </section>
-        <section class="gallery">
-            <div>
-                <img src="./assets/img/IMG_3466.HEIC" alt="">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12 col-lg-6">
+                        <p>Agustina: Gracias por la buena onda. Fue un cumpleaños hermoso compartido con toda mi gente
+                            haciendo algo
+                            que nos gusta y nos quedará de recuerdo</p>
+                        <p>Micaela: gracias por el taller que nos permitio saber todo el proceso de la ceramica y poner
+                            toda la
+                            energia en la arcilla. Re lindo encuentro!</p>
+                    </div>
+                    <div class="col-12 col-lg-6">
+                        <p>Mara: me encanto pasar el dia del amigo de una forma diferente y divertida. Esta buena la
+                            propuesta
+                            que dan para distintos eventos.</p>
+                        <p>Magali: "A mi hija le encanto hacer su cumpleaños con ustedes, una linda forma de pasar un
+                            momento diferente con
+                            sus amigas"</p>
+                    </div>
+                </div>
             </div>
-            <div>
-                <img src="./assets/img/IMG_3464.HEIC" alt="">
             </div>
-            <div class="item item3">3</div>
-            <div class="item item4">4</div>
-            <div class="item item5">5</div>
-            <div class="item item6">6</div>
-            <div class="item item7">7</div>
-            <div class="item item8">8</div>
-            <div class="item item9">9</div>
         </section>
     </main>
     <footer>
-        <div class="pie">
-        <h3 class="datos">Contacto</h3>
-        <p> 221 555 4444</p>
-        <h3 class="datos">Mail</h3>
-        <p>elepottery.ceramica@gmail.com</p>
-        <!-- Enlace absoluto -->
-        <h3 class="datos">Instagram</h3>
-        <a href="https://www.instagram.com/ele.pottery/">Ele.pottery</a>
-        </div>
+        <!-- Datos de contacto -->
+        <section class="pie">
+            <div class="container">
+                <div class="row">
+                    <div class="col-sm-5 col-lg-6">
+                        <h3 class="datos">Contacto</h3>
+                        <p> 221 555 4444</p>
+                        <h3 class="datos">Mail</h3>
+                        <p>elepottery.ceramica@gmail.com</p>
+                        <!-- Enlace absoluto -->
+                        <div class="link">
+                            <h3 class="datos">Instagram</h3>
+                            <a href="https://www.instagram.com/ele.pottery/">Ele.pottery</a>
+                        </div>
+                    </div>
+                    <!-- Formulario de contacto-->
+                    <div class="col-sm-7 col-lg-6">
+                        <h3>Contactate con nosotros</h3>
+                        <div class="formulario">
+                            <form action="url" method="post">
+                                <div class="campo">
+                                    <label for="">Nombre y Apellido:</label>
+                                </div>
+                                <div class="input"><input type="text" name="nombre" id="nombre">
+                                </div>
+                                <div class="campo">
+                                    <label for="Email">Email:</label>
+                                </div>
+                                <div class="input">
+                                    <input type="email" name="email" id="email">
+                                </div>
+                                <div class="campo">
+                                    <label for="celular">Celular</label>
+                                </div>
+                                <div class="input">
+                                    <input type="tel" name="telefono" id="telefono">
+                                </div>
+                                <div class="campo">
+                                    <label for="">Mensaje</label>
+                                </div>
+                                <div class="input">
+                                    <textarea name="mensaje" id="mensaje"></textarea>
+                                </div>
+                                <input type="submit" value="Enviar">
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
     </footer>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
 </body>
 
 </html>
